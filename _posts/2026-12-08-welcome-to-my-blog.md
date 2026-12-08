@@ -16,4 +16,4 @@ This is my first blog post on a GitHub Pages site built with Jekyll and the mini
 - How to set a Jekyll theme in `_config.yml`
 - How to create a post in the `_posts` folder
 
-Thanks for reading!
+Thanks for reading! Updated after the theme and homepage configuration.
